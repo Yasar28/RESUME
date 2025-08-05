@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MY RESUME</title>
+</head>
+<body>
+    <h1><center>Mohammed Yasher M</center></h1>
+    <hr>
+    <p>
+        Email: yashermohammedyasher@gmail.com <br>
+        Phone: 6382720488 <br>
+        Location: L N Patti, Kallakurichi
+    </p>
+
+    <h3>CAREER OBJECTIVE</h3>
+    <p>
+        Aspiring B.Tech student in Artificial Intelligence and Data Science with hands-on experience in MERN stack development.
+        Passionate about building real-time web applications and solving real-world problems through technology.
+        Eager to contribute to innovative projects, enhance my skills, and grow in a dynamic tech environment.
+    </p>
+
+    <h3>EDUCATIONAL QUALIFICATION</h3>
+    <table border="1" width="100%" cellspacing="0" cellpadding="6">
+        <tr>
+            <th>Degree</th>
+            <th>Institution</th>
+            <th>Year</th>
+            <th>Percentage/CGPA</th>
+        </tr>
+        <tr>
+            <td>B.Tech in Artificial Intelligence and Data Science</td>
+            <td>Muthayammal Engineering College</td>
+            <td>2022 - 2026</td>
+            <td>7.05 CGPA</td>
+        </tr>
+        <tr>
+            <td>HSC</td>
+            <td>Oxford Metric Higher Secondary School</td>
+            <td>2021 - 2022</td>
+            <td>67.5%</td>
+        </tr>
+        <tr>
+            <td>SSLC</td>
+            <td>Oxford Metric Higher Secondary School</td>
+            <td>2019 - 2020</td>
+            <td>78.8%</td>
+        </tr>
+    </table>
+
+    <h3>TECHNICAL SKILLS</h3>
+    <ul>
+        <li>Programming Languages: Java, Python, C</li>
+        <li>Web Technologies: HTML, CSS, JavaScript, Node.js, React.js, Express.js</li>
+        <li>Database: MongoDB, MySQL</li>
+        <li>Tools: VS Code, Eclipse, GitHub, Git</li>
+        <li>Soft Skills: Team Collaboration, Problem Solving, Decision Making</li>
+    </ul>
+
+    <h3>PROJECTS</h3>
+    <ol>
+        <li>
+            <b>Object Detection System</b>
+            <p>
+                Developed a real-time object detection system using OpenCV and deep learning models (YOLO/CNN) to
+                identify and classify multiple objects in live video feeds with high accuracy. Integrated the model with a user
+                interface for easy visualization and analysis.
+            </p>
+        </li>
+        <li>
+            <b>Crop Recommendation System</b>
+            <p>
+                Built a machine learning-based crop recommendation system using soil parameters (NPK, pH, rainfall) to
+                suggest optimal crops for cultivation. Achieved high prediction accuracy by training models on agricultural
+                datasets and optimizing for seasonal and regional factors.
+            </p>
+        </li>
+        <li>
+            <b>Student Information Management System</b>
+            <p>
+                Designed and implemented a MongoDB database to manage student profiles, attendance, and academic records.
+                Created backend logic using Node.js and collaborated with the frontend team for seamless data integration.
+            </p>
+        </li>
+        <li>
+            <b>Personal Portfolio Website</b>
+            <p>
+                Developed a static HTML/CSS-based website to showcase projects and skills. Gained understanding of
+                responsive design and frontend layout structure.
+            </p>
+        </li>
+    </ol>
+
+    <h3>ACHIEVEMENTS & CERTIFICATIONS</h3>
+    <ul>
+        <li>Distributed Systems – NPTEL</li>
+        <li>HackIndia 2025 Participant</li>
+        <li>Python Programming</li>
+        <li>C Programming</li>
+        <li>MongoDB Basics</li>
+        <li>NPTEL: Foundation of Cloud IoT and Edge ML</li>
+        <li>NPTEL: Design and Analysis of Algorithms</li>
+    </ul>
+
+    <h3>INTERNSHIP</h3>
+    <ul>
+        <li><b>Python Intern at Optimus</b></li>
+        <li>Duration: 3 months</li>
+        <li>Worked on backend scripting, debugging, and automation using Python</li>
+    </ul>
+
+    <h3>PERSONAL DETAILS</h3>
+    <ul>
+        <li><b>Date of Birth:</b> 28 February 2004</li>
+        <li><b>Nationality:</b> Indian</li>
+        <li><b>Languages Known:</b> English, Tamil</li>
+        <li><b>Hobbies:</b> Watching crime movies, Listening to music</li>
+    </ul>
+
+    <h3>DECLARATION</h3>
+    <p>
+        I hereby declare that the information provided above is true to the best of my knowledge and belief.
+    </p>
+    <p>
+        <b>Mohammed Yasher M</b><br>
+        Place: Bangalore<br>
+        Date: 05/08/2025
+    </p>
+</body>
+</html>
